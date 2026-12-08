@@ -86,7 +86,7 @@
     "vue-toastification": "^2.0.0-rc.5",
     "vue3-lazyload": "^0.3.8",
     "vuedraggable": "^4.1.0",
-    "ws": "^8.16.0",
+    "ws": "^8.23.1",
     "yaml": "^2.3.4"
   },
   "devDependencies": {
